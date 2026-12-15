@@ -2,5 +2,5 @@
   "name": "Sharif Test Coin",
   "symbol": "SHFT",
   "description": "Independent experimental token on Solana Devnet. No monetary value.",
-  "image": ""
+  "image": "https://raw.githubusercontent.com/shareefsa/sharif-test-token/main/logo.png"
 }
